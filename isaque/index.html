@@ -154,7 +154,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 <div class="snack gut" id="snack" hidden role="status" aria-live="polite"><div class="col"><span id="snacktx"></span><button type="button" id="snackx">OK</button></div></div>
 
-<script id="dados" type="application/json">{"s":"5HI9SnR8av/oeNLQKTAtTQ==","i":"cxTm8loL/nZNzA7m","c":"BkGrhrgwRT4JXXFJim/wKlQJTTdCn5G1jJi5Oid75v0dyy0lMbHwDKUa34KAkCdWdkZkxy2RHurWTfELoRCshxIXmfThk4Ja6rdyJSoqP+P5nBdVRnBPbaEetwVSY9kwRtHKTTfCxaF6D9GcRu6p547srMWOYvhYAJinnLBR+tZ1fIZW/VQzjec0yz02AUIf8moPJryk7TFOrOXDzaeeHIZHXAj+cl0nIr21B9acu7YfTKy7SnyWsWP9BY6vCVnVeDpzSM8jbu00okKAwJGZY/V4MxOp+r9GPG+t5EfcdYfopG78WCo3+7e2V7RX5cqp3JkvFvVaU05j2DUh1KkXRhoePvIJCXXBhFVe9c5MVp8NdKbwiZ645t1946ugeGOGVuiodTu4MjG80/uDRm3NumSnhzMf839yZS6A/i1yy0JLtL657DnvUw4RttLfyrHgK7M+qd5f98JdPr2oxSEzGvQtTXItDX1+Hsvmz5PlgjmTB1Jt9BdsDix44PXw6Hl8uQQ7IuKTum+MPGkby25hUny1MocwNEud4Crfcp9u21FvAjeNsRjVVO98FfvLCO6X3kLiWcUV6wEilwlB9C5ybMxdxuIvTjv74kxMgl7rqT2/wPIphXqeQfhvLWul8gAOh9NTe4i1aHtE+7QOrlNqda6nhhnpkG0xTSeKhPIdJoy4nHj0vulJGAvab7dNaQCbHI4lvaY8fFP/dYKpbUmdJ20XACbv/7jmKDJf7OFYDHqyufE50uT+p2szLx0jdWG08Ul/YCp6Fs4hfKN6I2gJdQ=="}</script>
+<script id="dados" type="application/json">{"s":"9n6wHura6vJvlO7s8QrzVg==","i":"1kxs29xcVeIuHfnh","c":"B9Lq+GzhmOeccWe1GezZo8PW6aoJiB7ZwwvhSW1tVmmw9fceeNupSRhTwZaBn3VQbjdL0OerpidiEG2mrTnyE838hW4w93YeHqqzxkfyjM7BBmtW7oP5LwnVOGNe8tfuoYpvpb2vkOxW12d8knp9J0IyENrWPZGjzum0fBjcyExZwpOG3H15/Pm0EI7LKxaDDeR+Oe6t2g3XlqLLdcaczUhme9KUf0qcsVMSa9eERolTFKDE3mIFLUr1h00u7y2w6dZxHP6vGIqM1TQJBlsTW8/QC7MnrWVo74Cm8HLXoDKGEau9iWNPOvYYAQtSVHb7xo2SLvw7gvO/n2VERIjogWJGovHvw0vyO/vv4fxM8WlhiY03AHgYOMrlPjQq9opAGNC8e69q901ectbumwsly9/iNyvi+R/vG5X32UiIzhvA9eNGazc1AOvHaCV4ReM7bLvmRQcSrM/p2LKJnVS9c5sdqr8FuPvInePIQ8fkEmwIpJ/8NJpFsFqNhUq7lQQuk0QXuArkPvPtBQQW6I6Lg6MmS1nmPjwzFjEISQFBxHc5EoDwVdVelxrvfy/QZKDX52oEK6HnZFWw4wFlciGs9POgKyA4PbqmoQBxkOU/TXgzCVHiwPHZZr2c6oD0lbpEr977F4JQLm37RIzTrOvlTes/17wMd5KjYevMr8Ob3j1UO5ClLpqDAnXBlOx9TnHQ4ADM/SHNm3sYDN/bxnQJIcrXQXoveahIdP4q+9SV2Dg2mHv+ZjdKjA5lsAFdWyyJkIHDF9q3StK1X7RGPdjNxg=="}</script>
 <script>
 const PRISTINE=document.body.innerHTML;
 const SKEL='<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>';
@@ -459,4 +459,5 @@ document.getElementById('atualizar').addEventListener('click',async()=>{
     catch(e2){snack('Atualizei só nesta tela ('+((e2&&e2.code)||'erro')+').')}}
   bt.disabled=false;bt.textContent='Atualizar agora'});
 </script>
+
 </body></html>
